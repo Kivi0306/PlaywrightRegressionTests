@@ -18,7 +18,7 @@ namespace PlaywrightDemo
             _browser = await _playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions { Headless = false });
             _context = await _browser.NewContextAsync();
             page = await _context.NewPageAsync();
-            await page.GotoAsync("");
+            await page.GotoAsync("https://momobizuat.momo.africa/momo4business-web-3-3-x/");
         }
 
         [TearDown]
@@ -37,7 +37,7 @@ namespace PlaywrightDemo
             await page.Locator(".MuiInputBase-root").ClickAsync();
             await page.GetByText("Ghana").ClickAsync();
             await page.GetByRole(AriaRole.Textbox).ClickAsync();
-            await page.GetByRole(AriaRole.Textbox).FillAsync("");
+            await page.GetByRole(AriaRole.Textbox).FillAsync("1234567890");
             await page.GetByRole(AriaRole.Button, new() { Name = "CONTINUE" }).ClickAsync();
             await page.Locator("input").First.ClickAsync();
             await page.Locator("input").First.FillAsync("1");
@@ -66,7 +66,6 @@ namespace PlaywrightDemo
         [Test]
         public async Task MomoBusinessQRCodeStickerTest()
         {
-            await page.GotoAsync("https://momobizuat.momo.africa/momo4business-web-3-3-x/");
             await page.GetByRole(AriaRole.Textbox).ClickAsync();
             await page.GetByRole(AriaRole.Textbox).FillAsync("");
             await page.GetByRole(AriaRole.Button, new() { Name = "CONTINUE" }).ClickAsync();
@@ -99,7 +98,6 @@ namespace PlaywrightDemo
         [Test]
         public async Task MomoBusinessAddCustomerTest()
         {
-            await page.GotoAsync("");
             await page.GetByRole(AriaRole.Textbox).ClickAsync();
             await page.GetByRole(AriaRole.Textbox).FillAsync("");
             await page.GetByRole(AriaRole.Button, new() { Name = "CONTINUE" }).ClickAsync();
@@ -138,7 +136,6 @@ namespace PlaywrightDemo
         [Test]
         public async Task TestCreateCustomerFail()
         {
-            await page.GotoAsync("");
             await page.GetByRole(AriaRole.Textbox).ClickAsync();
             await page.GetByRole(AriaRole.Textbox).FillAsync("");
             await page.GetByRole(AriaRole.Button, new() { Name = "CONTINUE" }).ClickAsync();
