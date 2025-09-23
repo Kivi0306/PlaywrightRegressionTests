@@ -2336,23 +2336,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\kiveshan.pather\\.nuget\\packages\\": {},
+    "C:\\Users\\kameel.raghunandan\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Dev\\PlaywrightRegressionTests\\PlaywrightDemo.csproj",
+      "projectUniqueName": "C:\\dev\\PlaywrightRegressionTests\\PlaywrightDemo.csproj",
       "projectName": "PlaywrightDemo",
-      "projectPath": "C:\\Dev\\PlaywrightRegressionTests\\PlaywrightDemo.csproj",
-      "packagesPath": "C:\\Users\\kiveshan.pather\\.nuget\\packages\\",
-      "outputPath": "C:\\Dev\\PlaywrightRegressionTests\\obj\\",
+      "projectPath": "C:\\dev\\PlaywrightRegressionTests\\PlaywrightDemo.csproj",
+      "packagesPath": "C:\\Users\\kameel.raghunandan\\.nuget\\packages\\",
+      "outputPath": "C:\\dev\\PlaywrightRegressionTests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\kiveshan.pather\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\kameel.raghunandan\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2418,7 +2418,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
