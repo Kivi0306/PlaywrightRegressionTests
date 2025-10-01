@@ -9,11 +9,17 @@ out/
 *.userosscache
 *.sln.docstates
 
-# Visual Studio Code workspace settings
+# Visual Studio workspace
 .vscode/
+.vs/
+*.psess
+*.vsp
+*.vspx
+*.vsmdi
 
 # Rider project files
 .idea/
+*.sln.iml
 
 # NuGet packages
 *.nupkg
@@ -22,7 +28,7 @@ out/
 !**/packages/build/
 !**/packages/repositories.config
 
-# MSTest test results
+# Test results
 TestResults/
 *.trx
 *.coverage
@@ -38,7 +44,34 @@ playwright/.cache/
 # OS generated files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# DotCover
+*.dotCover
+
+# User-specific files (JetBrains, VS, etc.)
+*.swp
+*.bak
+*.tmp
+
+# Local history for JetBrains IDEs
+.localhistory/
+
+# Node modules (if using JS/TS in Playwright)
+node_modules/
+
+# Python virtual environments (if any)
+venv/
+.env/
 
 # Others
-*.vs/
-_ReSharper*/
+*.orig
+*.cache
+*.pid
+*.pid.lock
