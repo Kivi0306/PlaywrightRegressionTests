@@ -1,7 +1,7 @@
 using Microsoft.Playwright;
 using NUnit.Framework;
 
-namespace PlaywrightDemo
+namespace PlaywrightDemo.TestBase
 {
     public abstract class PlaywrightTestBase
     {
