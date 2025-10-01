@@ -4,31 +4,8 @@ using NUnit.Framework;
 namespace PlaywrightDemo
 {
     [TestFixture]
-    public class MomoBusinessQRCodeTests
+    public class MomoBusinessQRCodeTests : PlaywrightTestBase
     {
-        private IPlaywright _playwright;
-        private IBrowser _browser;
-        private IBrowserContext _context;
-        private IPage page;
-
-        [SetUp]
-        public async Task SetUp()
-        {
-            _playwright = await Playwright.CreateAsync();
-            _browser = await _playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions { Headless = false });
-            _context = await _browser.NewContextAsync();
-            page = await _context.NewPageAsync();
-            await page.GotoAsync("https://momobizuat.momo.africa/momo4business-web-3-3-x/");
-        }
-
-        [TearDown]
-        public async Task TearDown()
-        {
-            await _context.ClearCookiesAsync();
-            await _context.CloseAsync();
-            await _browser.CloseAsync();
-            _playwright.Dispose();
-        }
         //Only use high level funtional test cases 
 
         [Test]
@@ -67,7 +44,7 @@ namespace PlaywrightDemo
         public async Task MomoBusinessQRCodeStickerTest()
         {
             await page.GetByRole(AriaRole.Textbox).ClickAsync();
-            await page.GetByRole(AriaRole.Textbox).FillAsync("");
+            await page.GetByRole(AriaRole.Textbox).FillAsync("https://momobizuat.momo.africa/momo4business-web-3-3-x/");
             await page.GetByRole(AriaRole.Button, new() { Name = "CONTINUE" }).ClickAsync();
             await page.Locator("input").First.ClickAsync();
             await page.Locator("input").First.FillAsync("1");
