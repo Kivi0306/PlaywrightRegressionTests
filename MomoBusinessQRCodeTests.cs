@@ -1,7 +1,7 @@
 using Microsoft.Playwright;
 using NUnit.Framework;
 
-namespace PlaywrightDemo
+namespace PlaywrightDemo 
 {
     [TestFixture]
     public class MomoBusinessQRCodeTests : PlaywrightTestBase
